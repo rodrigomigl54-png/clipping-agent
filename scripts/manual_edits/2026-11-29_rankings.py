@@ -41,6 +41,18 @@ SPECS = {
         ],
         fix={"xamix": "SNACKS", "door.": "STAR."},
     ),
+    "lambo": dict(
+        id="amp_ranking_agent_lambo", src_dir=SRC, src="agent_lambo", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Lambo Around The World Takes"], sub=("(last one ", "😭"),
+        moments=[
+            dict(slot=4, label="\"Are French people mean?\"", emoji="🇫🇷", parts=[(56.4, 66.5)]),
+            dict(slot=5, label="Risk the Lambo for $10K?", emoji="🏎", parts=[(817.2, 832.0)]),
+            dict(slot=3, label="\"Jewelry is all marketing\"", emoji="💎", parts=[(1059.8, 1066.1), (1087.4, 1093.7)]),
+            dict(slot=2, label="Japan in a Lambo = no bad days", emoji="🇯🇵", parts=[(1836.6, 1842.4)]),
+            dict(slot=1, label="\"I told you so\"", emoji="😭", parts=[(2632.3, 2638.6)]),
+        ],
+        fix={},
+    ),
     "silky": dict(
         id="core_ranking_silky_thanksgiving", src_dir=SRC, src="silky_tier", out_dir=CORE,
         title=["Ranking {Silky}'s", "Thanksgiving Food Takes"], sub=("(last one ", "🥚"),
