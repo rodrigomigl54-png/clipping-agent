@@ -14,6 +14,7 @@ ranking = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(ranking)
 SRC = str(ROOT / "assets/streams/2026-11-29")
 AMP = str(ROOT / "outputs/_PRIVATE_TEST/AMP/2026-11-29")
+CORE = str(ROOT / "outputs/_PRIVATE_TEST/CORE/2026-11-29")
 
 SPECS = {
     "amp": dict(
@@ -27,6 +28,18 @@ SPECS = {
             dict(slot=1, label="Engine stall mid-air", emoji="✈", parts=[(1926.7, 1934.0), (1955.0, 1961.6)]),
         ],
         fix={"dook": "DUKE", "mccollum,": "MCCOLLUM,"},
+    ),
+    "silky": dict(
+        id="core_ranking_silky_thanksgiving", src_dir=SRC, src="silky_tier", out_dir=CORE,
+        title=["Ranking {Silky}'s", "Thanksgiving Food Takes"], sub=("(last one ", "🥚"),
+        moments=[
+            dict(slot=4, label="Pho at Thanksgiving?", emoji="🍜", parts=[(555.6, 564.3)]),
+            dict(slot=5, label="\"Is that calamari?\"", emoji="🦑", parts=[(643.6, 652.3)]),
+            dict(slot=3, label="Cranberry sauce = kicked out", emoji="🥫", parts=[(1116.4, 1122.1), (1127.3, 1129.1)]),
+            dict(slot=2, label="\"I'm destroying baked beans\"", emoji="🫘", parts=[(1019.5, 1029.5)]),
+            dict(slot=1, label="Deviled eggs = never invited", emoji="🥚", parts=[(1364.0, 1368.7), (1386.0, 1394.1)]),
+        ],
+        fix={"fuh": "PHO", "big": "BAKED", "double": "DEVILED", "devil": "DEVILED", "cook": "KUK"},
     ),
 }
 
