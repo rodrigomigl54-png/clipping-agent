@@ -29,6 +29,18 @@ SPECS = {
         ],
         fix={"dook": "DUKE", "mccollum,": "MCCOLLUM,"},
     ),
+    "agent": dict(
+        id="amp_ranking_agent_6stars", src_dir=SRC, src="agent_6stars", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "6-Star GTA 6 Run"], sub=("(last one ", "⭐"),
+        moments=[
+            dict(slot=4, label="Survive 6 stars for 24h", emoji="🚨", parts=[(0.0, 12.1)]),
+            dict(slot=5, label="\"What did I do to you?\"", emoji="😭", parts=[(70.4, 72.8), (76.5, 80.7)]),
+            dict(slot=3, label="Snacks give 1 HP?!", emoji="🍫", parts=[(540.1, 553.4)]),
+            dict(slot=2, label="\"It's over, it's over\"", emoji="💀", parts=[(695.4, 701.5), (707.0, 708.7)]),
+            dict(slot=1, label="They refuse to give him 6", emoji="⭐", parts=[(1863.5, 1865.3), (1870.1, 1879.8)]),
+        ],
+        fix={"xamix": "SNACKS", "door.": "STAR."},
+    ),
     "silky": dict(
         id="core_ranking_silky_thanksgiving", src_dir=SRC, src="silky_tier", out_dir=CORE,
         title=["Ranking {Silky}'s", "Thanksgiving Food Takes"], sub=("(last one ", "🥚"),
