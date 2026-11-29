@@ -134,6 +134,17 @@ def render(spec):
         frames = (frames + [frames[-1]] * n)[:n] if frames else []
         for j, f in enumerate(frames):
             to = t0 + j / FPS
+            ts_src = x + j / FPS
+            if spec.get("blur"):
+                f = f.copy()
+            for bl in spec.get("blur", []):                  # optional: hide parts of the source frame
+                if bl.get("t0", -1e9) <= ts_src < bl.get("t1", 1e9):
+                    bx0, by0, bx1, by1 = bl["box"]
+                    X0b, Y0b, X1b, Y1b = int(bx0 * w), int(by0 * h), int(bx1 * w), int(by1 * h)
+                    reg = f[Y0b:Y1b, X0b:X1b]
+                    if reg.size:
+                        small = cv2.resize(reg, (max(1, reg.shape[1] // 16), max(1, reg.shape[0] // 16)))
+                        f[Y0b:Y1b, X0b:X1b] = cv2.GaussianBlur(cv2.resize(small, (reg.shape[1], reg.shape[0])), (0, 0), 6)
             bg = cv2.GaussianBlur(cv2.resize(f, (192, 108)), (0, 0), 5)
             bg = cv2.resize(bg, (int(H * 192 / 108), H))
             xo = (bg.shape[1] - W) // 2
@@ -146,7 +157,7 @@ def render(spec):
                 y0 += im.shape[0] - 18
             if sub is not None:
                 amp.paste(fr, sub, W / 2, y0 + 22)
-            for s in range(1, 6):
+            for s in ([] if spec.get("no_board") else range(1, 6)):
                 cy = ROW0 + (s - 1) * STEP + 40
                 paste_left(fr, nums[s], X0, cy)
                 for mj in range(mi + 1):
