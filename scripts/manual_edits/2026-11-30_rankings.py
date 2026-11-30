@@ -55,6 +55,24 @@ SPECS = {
         ],
         fix={"45k": "45K", "45k!": "45K!"},
     ),
+    "clips": dict(
+        id="amp_ranking_agent_gta_clips", src_dir=SRC, src="agent_gta_clips", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Craziest GTA 6 Clip Reactions"], sub=("(last one ", "💀"),
+        moments=[
+            dict(slot=4, label="\"The lesson was your life\"", emoji="💀", parts=[(95.4, 103.1)]),
+            dict(slot=5, label="The unluckiest NPC", emoji="🍀", parts=[(179.7, 186.6)]),
+            dict(slot=3, label="\"It's supposed to be family friendly\"", emoji="😇", parts=[(344.9, 352.9)]),
+            dict(slot=2, label="Lucia has a shower timer?!", emoji="🚿", parts=[(699.8, 702.3), (704.3, 712.4)]),
+            dict(slot=1, label="$60 Mandy romance DLC", emoji="💸", parts=[(949.2, 961.1)]),
+        ],
+        fix={"froxtra": "ROCKSTAR"},
+    ),
+    "nick": dict(
+        id="amp_agent_reacts_nickeh30", src_dir=SRC, src="agent_gta_clips", out_dir=AMP, no_board=True,
+        title=["{Agent 00} reacts to", "Nick Eh 30 in GTA 6"], sub=None,
+        moments=[dict(slot=1, label="", parts=[(1226.5, 1245.6), (1259.2, 1266.2)])],
+        fix={"a30,": "EH 30,", "a30": "EH 30"},
+    ),
 }
 
 if __name__ == "__main__":
