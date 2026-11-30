@@ -31,6 +31,18 @@ SPECS = {
         ],
         fix={},
     ),
+    "fit": dict(
+        id="amp_ranking_agent_fit", src_dir=SRC, src="agent_fit", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "30-Day Glow Up"], sub=("(last one ", "💪"),
+        moments=[
+            dict(slot=4, label="\"Back in my prime: 260.5\"", emoji="⚖", parts=[(95.3, 100.8), (101.0, 105.5)]),
+            dict(slot=5, label="Should've stayed in the Amazon", emoji="🌴", parts=[(368.9, 374.3)]),
+            dict(slot=3, label="\"I'll throw you in the Amazon\"", emoji="😤", parts=[(404.4, 416.6)]),
+            dict(slot=2, label="2,800 calories \"by accident\"", emoji="🍔", parts=[(629.0, 637.2)]),
+            dict(slot=1, label="The triceps are coming in", emoji="💪", parts=[(1557.6, 1567.4)]),
+        ],
+        fix={},
+    ),
 }
 
 if __name__ == "__main__":
