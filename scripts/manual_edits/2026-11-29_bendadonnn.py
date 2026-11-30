@@ -28,6 +28,12 @@ SPECS = {
         moments=[dict(slot=1, label="", parts=[(3184.0, 3191.0), (4182.8, 4196.7), (4201.7, 4212.6)])],
         blur=[OVERLAY, DESK_L], fix={},
     ),
+    "cheat": dict(          # added 2026-11-30
+        id="amp_ben_gta6_cheat", src_dir=SRC, src="ben_gta6", out_dir=OUT.replace("2026-11-29", "2026-11-30"), no_board=True,
+        title=["{BenDaDonnn} tries a", "GTA cheat code in GTA 6"], sub=None,
+        moments=[dict(slot=1, label="", parts=[(3884.8, 3903.6), (3469.8, 3472.7)])],
+        blur=[OVERLAY, dict(t0=3460, t1=3480, box=(0.55, 0.15, 1.0, 1.0))], fix={},
+    ),
 }
 
 if __name__ == "__main__":
