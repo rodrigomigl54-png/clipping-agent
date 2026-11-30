@@ -43,6 +43,18 @@ SPECS = {
         ],
         fix={},
     ),
+    "model": dict(
+        id="core_ranking_guess_model", src_dir=SRC, src="core_guess_model", out_dir=CORE,
+        title=["Ranking {CORE}'s", "Guess The Model Moments"], sub=("(last one ", "😱"),
+        moments=[
+            dict(slot=4, label="\"You're not a model, bro\"", emoji="🙅", parts=[(1155.3, 1166.1)]),
+            dict(slot=5, label="\"What runway?\" City Gear", emoji="👟", parts=[(1346.9, 1358.9)]),
+            dict(slot=3, label="Too jolly to be an actor", emoji="😂", parts=[(1478.0, 1487.0)]),
+            dict(slot=2, label="\"Six brands?\" Get him out", emoji="🚪", parts=[(3112.2, 3117.5), (3126.4, 3130.3)]),
+            dict(slot=1, label="He played Michael Jordan", emoji="😱", parts=[(3241.9, 3247.9), (3258.1, 3266.7), (3271.0, 3275.7)]),
+        ],
+        fix={"45k": "45K", "45k!": "45K!"},
+    ),
 }
 
 if __name__ == "__main__":
