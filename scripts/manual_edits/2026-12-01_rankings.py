@@ -30,6 +30,18 @@ SPECS = {
         ],
         fix={"marlin.": "MARLON.", "marlin": "MARLON"},
     ),
+    "marlon": dict(
+        id="core_ranking_marlon_gta_ending", src_dir=SRC, src="marlon_gta", out_dir=CORE,
+        title=["Ranking {Marlon}'s", "GTA 6 Ending Reactions"], sub=("(last one ", "💔"),
+        moments=[
+            dict(slot=4, label="Paid $220K for nothing", emoji="💸", parts=[(1028.3, 1033.0)]),
+            dict(slot=5, label="\"Bonnie and Clyde\" jailbreak", emoji="🚔", parts=[(1319.3, 1325.1)]),
+            dict(slot=3, label="\"Fast and Furious!\"", emoji="🏎", parts=[(2085.6, 2090.0), (2097.3, 2103.1)]),
+            dict(slot=2, label="\"We got the same ending\"", emoji="🤝", parts=[(2549.0, 2559.3)]),
+            dict(slot=1, label="\"I'll never play this again\"", emoji="💔", parts=[(2713.1, 2726.1)]),
+        ],
+        fix={"marty": "MARTY"},
+    ),
     "driver": dict(
         id="amp_ranking_agent_driver", src_dir=SRC, src="agent_driver", out_dir=AMP,
         title=["Ranking {Agent 00}'s", "\"Best Driver In GTA 6\" Run"], sub=("(last one ", "🏁"),
