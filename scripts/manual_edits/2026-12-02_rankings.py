@@ -30,6 +30,18 @@ SPECS = {
         ],
         fix={"proto": "PROTO"},
     ),
+    "ai": dict(
+        id="amp_ranking_kai_emma_ai", src_dir=SRC, src="kai_ai", out_dir=AMP,
+        title=["Ranking {Kai Cenat} vs", "The Scariest AI Bot"], sub=("(last one ", "😭"),
+        moments=[
+            dict(slot=4, label="She knows his hoodie color", emoji="👀", parts=[(307.0, 313.0), (317.7, 318.5)]),
+            dict(slot=5, label="\"You hacked my database\"", emoji="💻", parts=[(340.6, 347.5)]),
+            dict(slot=3, label="She guessed the basement", emoji="🏠", parts=[(412.9, 419.5), (444.4, 447.1)]),
+            dict(slot=2, label="\"No, you demon!\"", emoji="😈", parts=[(763.9, 773.0)]),
+            dict(slot=1, label="Starting AI drama", emoji="😭", parts=[(985.5, 997.3), (1002.3, 1004.2)]),
+        ],
+        fix={"sanat": "CENAT", "sanat,": "CENAT,"},
+    ),
     "house": dict(
         id="core_ranking_stable_house", src_dir=SRC, src="stable_house", out_dir=CORE,
         title=["Ranking {Stable Ronaldo}'s", "$20M CORE House Makeover"], sub=("(last one ", "🎄"),
