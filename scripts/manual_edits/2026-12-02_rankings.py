@@ -30,6 +30,18 @@ SPECS = {
         ],
         fix={"proto": "PROTO"},
     ),
+    "house": dict(
+        id="core_ranking_stable_house", src_dir=SRC, src="stable_house", out_dir=CORE,
+        title=["Ranking {Stable Ronaldo}'s", "$20M CORE House Makeover"], sub=("(last one ", "🎄"),
+        moments=[
+            dict(slot=4, label="Can't fold the car seats", emoji="🚗", parts=[(223.1, 234.3)]),
+            dict(slot=5, label="\"Mid mid mid mid\"", emoji="🍭", parts=[(540.6, 547.0)]),
+            dict(slot=3, label="Taller than him", emoji="🦌", parts=[(578.5, 593.5)]),
+            dict(slot=2, label="\"I'm a grown man\"", emoji="💪", parts=[(878.7, 885.3)]),
+            dict(slot=1, label="\"I didn't really do this\"", emoji="🎄", parts=[(1041.8, 1054.7)]),
+        ],
+        fix={},
+    ),
 }
 
 if __name__ == "__main__":
