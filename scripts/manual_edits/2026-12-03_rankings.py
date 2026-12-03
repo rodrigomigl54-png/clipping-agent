@@ -42,6 +42,18 @@ SPECS = {
         ],
         fix={"lacey,": "LACY,", "lacey": "LACY", "clicks": "CLIX"},
     ),
+    "agent": dict(
+        id="amp_ranking_agent_6stars_2", src_dir=SRC, src="agent_6stars2", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "6-Star Escape Attempts"], sub=("(last one ", "😭"),
+        moments=[
+            dict(slot=4, label="All that prep, ended by a Humvee", emoji="🚙", parts=[(84.1, 98.8)]),
+            dict(slot=5, label="\"Why am I proud of myself?\"", emoji="🏃", parts=[(515.9, 520.7)]),
+            dict(slot=3, label="Lost 5 stars in a taxi?!", emoji="🚕", parts=[(1362.8, 1375.6)]),
+            dict(slot=2, label="\"What are the odds?!\"", emoji="🎲", parts=[(3444.8, 3450.1)]),
+            dict(slot=1, label="\"I'm a civilian, man\"", emoji="😭", parts=[(3747.0, 3761.5)]),
+        ],
+        fix={"hunby": "HUMVEE"},
+    ),
 }
 
 if __name__ == "__main__":
