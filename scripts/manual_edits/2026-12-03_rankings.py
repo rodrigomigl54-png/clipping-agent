@@ -30,6 +30,18 @@ SPECS = {
         ],
         fix={"fuh": "PHO"},
     ),
+    "lacy": dict(
+        id="core_ranking_lacy_pros", src_dir=SRC, src="lacy_pros", out_dir=CORE,
+        title=["Ranking {Lacy}'s", "Pro-Carried FNCS"], sub=("(last one ", "🏆"),
+        moments=[
+            dict(slot=4, label="Paid Rise & Clix to carry him", emoji="💸", parts=[(7.3, 21.9)]),
+            dict(slot=5, label="\"I'll get you a gun\"", emoji="🔫", parts=[(516.9, 528.6)]),
+            dict(slot=3, label="\"Lacy, good job!\"", emoji="👏", parts=[(858.8, 866.5)]),
+            dict(slot=2, label="Lacy gets the kill", emoji="🎯", parts=[(1053.3, 1063.3)]),
+            dict(slot=1, label="\"I got the champ\"", emoji="🏆", parts=[(721.8, 740.8)]),
+        ],
+        fix={"lacey,": "LACY,", "lacey": "LACY", "clicks": "CLIX"},
+    ),
 }
 
 if __name__ == "__main__":
