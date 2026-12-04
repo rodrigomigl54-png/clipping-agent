@@ -1,0 +1,37 @@
+"""Ranking clips 2026-12-04 (format: scripts/manual_edits/ranking.py, no SFX). Moments found and cut by us from the
+creators' own uploads (free vidIQ import, 360p).
+  convict  Agent 00 Gaming "An Ex-Convict Judges GTA 6 Crimes.." (czCMdPQbgQ4)                         [AMP]
+  cheater  Agent 00 "She's Dating a Serial Cheater.." (XTwKfK7tqBU) — only Agent's own commentary       [AMP]
+  la       Silky "Exploring Los Angeles With JasonTheWeen!" (0l_2Wf22F4I)                            [CORE]
+  tourney  Lacy "I Hosted a $25,000 Fortnite Tournament" (3TxnjEUOI08)                               [CORE]
+"""
+import importlib.util
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+_s = importlib.util.spec_from_file_location("ranking", ROOT / "scripts/manual_edits/ranking.py")
+ranking = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(ranking)
+SRC = str(ROOT / "assets/streams/2026-12-04")
+AMP = str(ROOT / "outputs/_PRIVATE_TEST/AMP/2026-12-04")
+CORE = str(ROOT / "outputs/_PRIVATE_TEST/CORE/2026-12-04")
+
+SPECS = {
+    "convict": dict(
+        id="amp_ranking_agent_ex_convict", src_dir=SRC, src="agent_convict", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Ex-Convict GTA 6 Reviews"], sub=("(last one ", "🚔"),
+        moments=[
+            dict(slot=4, label="\"He needs a whole new face\"", emoji="🎭", parts=[(46.4, 57.3)]),
+            dict(slot=5, label="Duffel bag = \"just laundry\"", emoji="👜", parts=[(99.4, 107.4)]),
+            dict(slot=3, label="Cops can take your Ring cam", emoji="📹", parts=[(472.6, 478.8)]),
+            dict(slot=2, label="Did Lucia snitch?!", emoji="🤫", parts=[(944.0, 953.9)]),
+            dict(slot=1, label="Hacked ankle monitor = fake", emoji="🚔", parts=[(1297.6, 1308.5)]),
+        ],
+        fix={"confic.": "CONVICT.", "confic": "CONVICT"},
+    ),
+}
+
+if __name__ == "__main__":
+    for k in sys.argv[1:] or list(SPECS):
+        print(k, ranking.render(SPECS[k]), flush=True)
