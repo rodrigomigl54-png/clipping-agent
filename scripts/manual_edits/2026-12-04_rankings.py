@@ -30,6 +30,18 @@ SPECS = {
         ],
         fix={"confic.": "CONVICT.", "confic": "CONVICT"},
     ),
+    "cheater": dict(
+        id="amp_ranking_agent_cheater", src_dir=SRC, src="agent_cheater", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Serial Cheater Takes"], sub=("(last one ", "🕵"),
+        moments=[
+            dict(slot=4, label="\"Why are you special?\"", emoji="🤨", parts=[(42.1, 46.9)]),
+            dict(slot=5, label="Only if it was Chappelle's box", emoji="📦", parts=[(1009.9, 1020.0)]),
+            dict(slot=3, label="\"It's a charger, bro\"", emoji="🔌", parts=[(1389.0, 1396.8)]),
+            dict(slot=2, label="\"She's the female LeBron\"", emoji="🏀", parts=[(2545.9, 2556.7)]),
+            dict(slot=1, label="\"She's a CIA agent\"", emoji="🕵", parts=[(2767.8, 2777.8)]),
+        ],
+        fix={},
+    ),
     "la": dict(
         id="core_ranking_silky_jason_la", src_dir=SRC, src="silky_jason_la", out_dir=CORE,
         title=["Ranking {Silky} & {Jason}'s", "LA Day Out"], sub=("(last one ", "🛵"),
