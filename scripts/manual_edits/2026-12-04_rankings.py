@@ -30,6 +30,18 @@ SPECS = {
         ],
         fix={"confic.": "CONVICT.", "confic": "CONVICT"},
     ),
+    "la": dict(
+        id="core_ranking_silky_jason_la", src_dir=SRC, src="silky_jason_la", out_dir=CORE,
+        title=["Ranking {Silky} & {Jason}'s", "LA Day Out"], sub=("(last one ", "🛵"),
+        moments=[
+            dict(slot=4, label="CORE book club?", emoji="📚", parts=[(1712.1, 1714.7), (1725.7, 1732.0)]),
+            dict(slot=5, label="Rainy-day business advice", emoji="🌧", parts=[(705.3, 718.6)]),
+            dict(slot=3, label="\"He knows what I want\"", emoji="✊", parts=[(795.8, 809.4)]),
+            dict(slot=2, label="Jason's CS degree", emoji="💻", parts=[(1808.6, 1819.1)]),
+            dict(slot=1, label="Sharing one moped", emoji="🛵", parts=[(428.6, 441.8)]),
+        ],
+        fix={},
+    ),
 }
 
 if __name__ == "__main__":
