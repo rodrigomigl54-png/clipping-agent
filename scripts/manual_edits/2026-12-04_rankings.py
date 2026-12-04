@@ -42,6 +42,18 @@ SPECS = {
         ],
         fix={},
     ),
+    "tourney": dict(
+        id="core_ranking_lacy_tourney", src_dir=SRC, src="lacy_tourney", out_dir=CORE,
+        title=["Ranking {Lacy}'s", "$25,000 Fortnite Tournament"], sub=("(last one ", "💰"),
+        moments=[
+            dict(slot=4, label="Pros + creators, $25K", emoji="🎮", parts=[(0.0, 5.5), (429.4, 432.6)]),
+            dict(slot=5, label="\"This website is trash!\"", emoji="💻", parts=[(1364.9, 1376.6)]),
+            dict(slot=3, label="Best solo clip he's seen", emoji="🔥", parts=[(782.5, 784.7), (789.3, 795.7)]),
+            dict(slot=2, label="\"This is anybody's game!\"", emoji="😱", parts=[(1619.4, 1631.8)]),
+            dict(slot=1, label="And the winner is...", emoji="💰", parts=[(2201.7, 2211.0), (2218.8, 2221.6), (2229.5, 2235.0)]),
+        ],
+        fix={"$25": "$25,000", ",000": ""},
+    ),
 }
 
 if __name__ == "__main__":
