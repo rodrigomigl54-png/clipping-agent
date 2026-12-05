@@ -30,6 +30,18 @@ SPECS = {
         ],
         fix={"marlin": "MARLON", "marlin's": "MARLON'S", "marlin.": "MARLON."},
     ),
+    "cars": dict(
+        id="amp_ranking_agent_chinese_cars", src_dir=SRC, src="agent_cars", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Chinese Car Reactions"], sub=("(last one ", "🚗"),
+        moments=[
+            dict(slot=4, label="\"We finna smuggle this in\"", emoji="📦", parts=[(451.4, 455.4)]),
+            dict(slot=5, label="Program it to be your servant", emoji="🤖", parts=[(663.1, 669.3)]),
+            dict(slot=3, label="A car with pet mode?!", emoji="🐶", parts=[(1438.8, 1440.9), (1450.1, 1451.8)]),
+            dict(slot=2, label="\"Tell me the downside\"", emoji="🤨", parts=[(1175.5, 1188.3)]),
+            dict(slot=1, label="\"I will fly to China\"", emoji="✈", parts=[(2166.6, 2172.3), (2188.1, 2193.0)]),
+        ],
+        fix={"bong,": "BAUM,", "bong": "BAUM"},
+    ),
 }
 
 if __name__ == "__main__":
