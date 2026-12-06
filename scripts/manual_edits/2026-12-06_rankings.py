@@ -29,6 +29,18 @@ SPECS = {
         ],
         fix={},
     ),
+    "goodbye": dict(
+        id="core_ranking_marlon_fake_funeral", src_dir=SRC, src="lacy_goodbye", out_dir=CORE,
+        title=["Ranking {CORE}'s", "Fake Funeral For Marlon"], sub=("(last one ", "🕊"),
+        moments=[
+            dict(slot=4, label="How Marlon \"died a hero\"", emoji="🚌", parts=[(85.0, 103.0)]),
+            dict(slot=5, label="\"The king passed away\"", emoji="👑", parts=[(156.7, 173.3)]),
+            dict(slot=3, label="\"He's in the sky!\"", emoji="☁", parts=[(605.9, 618.5), (638.8, 641.0)]),
+            dict(slot=2, label="\"He never stopped filming\"", emoji="🎥", parts=[(1531.4, 1537.9)]),
+            dict(slot=1, label="\"The duo of my lifetime\"", emoji="🕊", parts=[(2409.7, 2422.4)]),
+        ],
+        fix={"marlin": "MARLON", "marlin's": "MARLON'S", "marlin.": "MARLON.", "marlin,": "MARLON,", "arlin's": "MARLON'S"},
+    ),
 }
 
 if __name__ == "__main__":
