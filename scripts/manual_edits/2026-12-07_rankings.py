@@ -1,0 +1,35 @@
+"""Ranking clips 2026-12-07 (format: scripts/manual_edits/ranking.py, no SFX). Moments found and cut by us from the
+creators' own uploads (free vidIQ import, 360p).
+  pets      Stable Ronaldo "Seafood Boil Mukbang" (M3iOOlXDktY) — only the pet stories (edibles/sex talk skipped) [CORE]
+  atlanta   Agent 00 "Hunting Down Atlanta's Most Wanted Criminals" (QpdRWzfWpL8) — only Agent's own reactions  [AMP]
+"""
+import importlib.util
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+_s = importlib.util.spec_from_file_location("ranking", ROOT / "scripts/manual_edits/ranking.py")
+ranking = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(ranking)
+SRC = str(ROOT / "assets/streams/2026-12-07")
+AMP = str(ROOT / "outputs/_PRIVATE_TEST/AMP/2026-12-07")
+CORE = str(ROOT / "outputs/_PRIVATE_TEST/CORE/2026-12-07")
+
+SPECS = {
+    "pets": dict(
+        id="core_ranking_stable_pet_stories", src_dir=SRC, src="stable_seafood", out_dir=CORE,
+        title=["Ranking {CORE}'s", "Craziest Pet Stories"], sub=("(last one ", "🦎"),
+        moments=[
+            dict(slot=4, label="\"They're in the lake... living\"", emoji="🐢", parts=[(238.5, 246.1)]),
+            dict(slot=5, label="Dogs that lived to 18", emoji="🐶", parts=[(311.0, 320.5)]),
+            dict(slot=3, label="The guinea pig got sat on", emoji="🐹", parts=[(161.9, 166.4), (173.7, 178.5)]),
+            dict(slot=2, label="The fish that kept escaping", emoji="🐟", parts=[(251.1, 263.5)]),
+            dict(slot=1, label="Banned from owning Komodo dragons", emoji="🦎", parts=[(420.7, 431.8)]),
+        ],
+        fix={"los": "LOS", "los.": "LOS.", "los,": "LOS,"},
+    ),
+}
+
+if __name__ == "__main__":
+    for k in sys.argv[1:] or list(SPECS):
+        print(k, ranking.render(SPECS[k]), flush=True)
