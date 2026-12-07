@@ -1,7 +1,7 @@
 """Ranking clips 2026-12-07 (format: scripts/manual_edits/ranking.py, no SFX). Moments found and cut by us from the
 creators' own uploads (free vidIQ import, 360p).
   pets      Stable Ronaldo "Seafood Boil Mukbang" (M3iOOlXDktY) — only the pet stories (edibles/sex talk skipped) [CORE]
-  atlanta   Agent 00 "Hunting Down Atlanta's Most Wanted Criminals" (QpdRWzfWpL8) — only Agent's own reactions  [AMP]
+  cars      Lacy "how I bought 4 cars in a year.." (AGVSAR99P7A)                                             [CORE]
 """
 import importlib.util
 import sys
@@ -27,6 +27,18 @@ SPECS = {
             dict(slot=1, label="Banned from owning Komodo dragons", emoji="🦎", parts=[(420.7, 431.8)]),
         ],
         fix={"los": "LOS", "los.": "LOS.", "los,": "LOS,"},
+    ),
+    "cars": dict(
+        id="core_ranking_lacy_fourth_car", src_dir=SRC, src="lacy_cars", out_dir=CORE,
+        title=["Ranking {Lacy}'s", "4th Car Pickup Moments"], sub=("(last one ", "🚗"),
+        moments=[
+            dict(slot=4, label="\"I have a family car now\"", emoji="👨‍👩‍👦", parts=[(476.0, 486.3)]),
+            dict(slot=5, label="\"BMW, please sponsor me\"", emoji="🙏", parts=[(438.0, 447.3)]),
+            dict(slot=3, label="Coco vs the white seats", emoji="🐶", parts=[(805.0, 817.3)]),
+            dict(slot=2, label="\"Better drive than a Urus\"", emoji="🏎", parts=[(365.0, 374.6)]),
+            dict(slot=1, label="How trolling Clix made him a streamer", emoji="🎮", parts=[(1019.0, 1032.3), (1044.0, 1049.6)]),
+        ],
+        fix={"clicks": "CLIX", "clicks.": "CLIX.", "clicks,": "CLIX,", "lacey": "LACY", "lacey,": "LACY,"},
     ),
 }
 
