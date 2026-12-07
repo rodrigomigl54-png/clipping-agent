@@ -1,6 +1,7 @@
 """Ranking clips 2026-12-07 (format: scripts/manual_edits/ranking.py, no SFX). Moments found and cut by us from the
 creators' own uploads (free vidIQ import, 360p).
   pets      Stable Ronaldo "Seafood Boil Mukbang" (M3iOOlXDktY) — only the pet stories (edibles/sex talk skipped) [CORE]
+  game21    Silky "CORE GAME OF 21!" (menzohFoKDM)                                                           [CORE]
   cars      Lacy "how I bought 4 cars in a year.." (AGVSAR99P7A)                                             [CORE]
 """
 import importlib.util
@@ -39,6 +40,18 @@ SPECS = {
             dict(slot=1, label="How trolling Clix made him a streamer", emoji="🎮", parts=[(1019.0, 1032.3), (1044.0, 1049.6)]),
         ],
         fix={"clicks": "CLIX", "clicks.": "CLIX.", "clicks,": "CLIX,", "lacey": "LACY", "lacey,": "LACY,"},
+    ),
+    "game21": dict(
+        id="core_ranking_game_of_21", src_dir=SRC, src="silky_21", out_dir=CORE,
+        title=["Ranking {CORE}'s", "Game Of 21 Moments"], sub=("(last one ", "🏀"),
+        moments=[
+            dict(slot=4, label="Refused to win off a free throw", emoji="🙅", parts=[(981.4, 993.5)]),
+            dict(slot=5, label="\"Ready for winter sports\"", emoji="🥶", parts=[(12.3, 20.6)]),
+            dict(slot=3, label="Shooting over his head", emoji="🎯", parts=[(1855.6, 1869.6)]),
+            dict(slot=2, label="Ran straight into the camera", emoji="🎥", parts=[(2359.1, 2370.0), (2377.6, 2381.0)]),
+            dict(slot=1, label="\"I took back what's mine\"", emoji="🏆", parts=[(2431.8, 2443.8)]),
+        ],
+        fix={},
     ),
 }
 
