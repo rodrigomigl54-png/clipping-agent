@@ -2,6 +2,7 @@
 creators' own uploads (free vidIQ import, 360p).
   bh        Silky "Stuck In Beverly Hills With JasonTheWeen.." (ZSXat8wHj1c) — "pay pig"/OnlyFans talk left out  [CORE]
   gm        Marlon "CORE Pulled Up To Gentle Monster!" (Sx77lP8UocI) — Gemini smart-glasses demos  [CORE]
+  bts       Kai "Road To Doomsday | Behind The Scenes" — only Kai on set, no Marvel trailer footage/music  [AMP]
 """
 import importlib.util
 import sys
@@ -39,6 +40,19 @@ SPECS = {
             dict(slot=1, label="The CORE reunion", emoji="🫂", parts=[(98.0, 105.4)]),
         ],
         fix={"marlin,": "MARLON,", "marlin": "MARLON", "coreboys,": "CORE BOYS,"},
+    ),
+    "bts": dict(
+        id="amp_ranking_kai_marvel_set", src_dir=SRC, src="kai_bts", out_dir=AMP,
+        title=["Ranking {Kai}'s", "Marvel Set Moments"], sub=("(last one ", "🕷"),
+        moments=[
+            dict(slot=4, label="\"Can I speak to a manager?\"", emoji="📞", parts=[(403.7, 408.3), (470.8, 478.5)]),
+            dict(slot=5, label="Same line, take after take", emoji="🎬", parts=[(392.1, 402.2)]),
+            dict(slot=3, label="Calling the director from outside", emoji="🚪", parts=[(655.6, 661.8)]),
+            dict(slot=2, label="Marvel movies on stream, no strike", emoji="📺", parts=[(292.2, 301.4)]),
+            dict(slot=1, label="Spider-Man kid on the Avengers set", emoji="🕷", parts=[(24.1, 40.3)]),
+        ],
+        fix={"constant": "KAI", "at": "CENAT", "rizzo": "RUSSO,", "square": "SUPERHERO",
+             "yay": "THIS", "hi": "HIGH"},
     ),
 }
 
