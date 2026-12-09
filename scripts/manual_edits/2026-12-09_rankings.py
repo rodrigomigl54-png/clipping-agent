@@ -1,6 +1,7 @@
 """Ranking clips 2026-12-09 (format: scripts/manual_edits/ranking.py, no SFX). Moments found and cut by us from the
 creators' own uploads (free vidIQ import, 360p).
   bh        Silky "Stuck In Beverly Hills With JasonTheWeen.." (ZSXat8wHj1c) — "pay pig"/OnlyFans talk left out  [CORE]
+  gm        Marlon "CORE Pulled Up To Gentle Monster!" (Sx77lP8UocI) — Gemini smart-glasses demos  [CORE]
 """
 import importlib.util
 import sys
@@ -26,6 +27,18 @@ SPECS = {
             dict(slot=1, label="Silky Jr. for life", emoji="🫶", parts=[(1299.0, 1311.2)]),
         ],
         fix={"jason": "JASON", "wien": "WEEN", "brewing.": "RUINED.", "brewing": "RUINED"},
+    ),
+    "gm": dict(
+        id="core_ranking_marlon_gentle_monster", src_dir=SRC, src="marlon_gm", out_dir=CORE,
+        title=["Ranking {Marlon}'s", "Smart Glasses Moments"], sub=("(last one ", "🫂"),
+        moments=[
+            dict(slot=4, label="Gemini speaks his Swedish accent", emoji="🇸🇪", parts=[(603.2, 613.2)]),
+            dict(slot=5, label="It knew the horse was fake", emoji="🐴", parts=[(624.9, 627.4), (630.0, 639.6)]),
+            dict(slot=3, label="\"Faces are redacted\"", emoji="🕶", parts=[(717.6, 731.4)]),
+            dict(slot=2, label="\"Get him out the store\"", emoji="🚪", parts=[(738.7, 743.2), (2095.6, 2099.3)]),
+            dict(slot=1, label="The CORE reunion", emoji="🫂", parts=[(98.0, 105.4)]),
+        ],
+        fix={"marlin,": "MARLON,", "marlin": "MARLON", "coreboys,": "CORE BOYS,"},
     ),
 }
 
