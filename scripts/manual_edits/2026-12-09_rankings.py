@@ -1,8 +1,9 @@
 """Ranking clips 2026-12-09 (format: scripts/manual_edits/ranking.py, no SFX). Moments found and cut by us from the
 creators' own uploads (free vidIQ import, 360p).
   bh        Silky "Stuck In Beverly Hills With JasonTheWeen.." (ZSXat8wHj1c) — "pay pig"/OnlyFans talk left out  [CORE]
+  skipped   Adapt "CORE Reunites!" (pUEDglpOHlU) — same event as gm
   gm        Marlon "CORE Pulled Up To Gentle Monster!" (Sx77lP8UocI) — Gemini smart-glasses demos  [CORE]
-  bts       Kai "Road To Doomsday | Behind The Scenes" — only Kai on set, no Marvel trailer footage/music  [AMP]
+  bts       Kai "Road To Doomsday | Behind The Scenes" (NqY_ixVT6Ak) — only Kai on set, no Marvel trailer footage/music  [AMP]
 """
 import importlib.util
 import sys
