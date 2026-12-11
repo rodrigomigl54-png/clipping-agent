@@ -2,6 +2,7 @@
 creators' own uploads (free vidIQ import, 360p).
   cfa       Stable "I Tried Every Item From Chick-Fil-A!" (aB8gVm6EsTA) with Lacy — "fat people"/"pedo"/church jokes left out  [CORE]
   gadgets   Kai "Trying Avengers Gadgets In Real Life!" (iD-PTIrZeXI) — prop maker's working props, no trailer footage  [AMP]
+  room      Kai "Revealing My Custom Built Avengers Room!" (c_stYCfxF9Q) — Russo video message left out (Marvel footage)  [AMP]
   bball     Marlon "I Played Basketball With CORE.." (7StszhG7Vik) — slur at 14:58 and insult-heavy trash talk left out  [CORE]
   skipped   Fanum "rakai is officially a lamb bro.." (psF4pveajSI) — vidIQ free import failed (download refused)
 """
@@ -41,6 +42,18 @@ SPECS = {
             dict(slot=1, label="Not worthy of Thor's hammer", emoji="🔨", parts=[(69.2, 74.0), (80.0, 81.6), (84.2, 90.6)]),
         ],
         fix={"gunwalker": "WINTER SOLDIER"},
+    ),
+    "room": dict(
+        id="amp_ranking_kai_avengers_room", src_dir=SRC, src="kai_room", out_dir=AMP,
+        title=["Ranking {Kai}'s", "Avengers Room Moments"], sub=("(last one ", "🫶"),
+        moments=[
+            dict(slot=4, label="\"Nobody in the world knows\"", emoji="🤫", parts=[(405.0, 412.3)]),
+            dict(slot=5, label="Real Thor's hammer from 2011", emoji="🔨", parts=[(134.8, 142.7)]),
+            dict(slot=3, label="They brought the Tesseract", emoji="💎", parts=[(293.2, 305.6)]),
+            dict(slot=2, label="The Avengers are coming", emoji="🛡", parts=[(494.6, 504.6)]),
+            dict(slot=1, label="Mom: \"Greater than great\"", emoji="🫶", parts=[(676.0, 690.0)]),
+        ],
+        fix={},
     ),
     "bball": dict(
         id="core_ranking_marlon_core_basketball", src_dir=SRC, src="marlon_bball", out_dir=CORE,
