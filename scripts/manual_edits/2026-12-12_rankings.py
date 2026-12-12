@@ -4,6 +4,7 @@ creators' own uploads (free vidIQ import, 360p).
             "gay edits" and sad "proud of me" parts left out  [CORE]
   consp2    Agent 00 "Conspiracy Theorists Were Right AGAIN.." (9AlrK9vevvY) — only Agent's own commentary (no narrator /
             VW footage); slurs at 0:57, 1:57, 33:11 left out  [AMP]
+  skipped   Silky "SHORT STREAM" (PXd7JxXUTxY) — same basketball game as 2026-12-11 bball + many slurs
   skipped   Fanum "rakai is officially a lamb bro.." (psF4pveajSI) — vidIQ free import failed twice
 """
 import importlib.util
