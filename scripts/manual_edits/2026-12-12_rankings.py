@@ -2,6 +2,8 @@
 creators' own uploads (free vidIQ import, 360p).
   aigf      Stable "Meeting My AI Girlfriend.." (6Tns3qOuD9Y) — sexual questions, weight/looks, constipation story,
             "gay edits" and sad "proud of me" parts left out  [CORE]
+  consp2    Agent 00 "Conspiracy Theorists Were Right AGAIN.." (9AlrK9vevvY) — only Agent's own commentary (no narrator /
+            VW footage); slurs at 0:57, 1:57, 33:11 left out  [AMP]
   skipped   Fanum "rakai is officially a lamb bro.." (psF4pveajSI) — vidIQ free import failed twice
 """
 import importlib.util
@@ -28,6 +30,18 @@ SPECS = {
             dict(slot=1, label="She hung up on him", emoji="📵", parts=[(641.4, 647.3), (657.4, 664.1)]),
         ],
         fix={"marlin": "MARLON", "enter": "END THIS"},
+    ),
+    "consp2": dict(
+        id="amp_ranking_agent_conspiracy_takes_2", src_dir=SRC, src="agent_consp2", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Conspiracy Takes Pt. 2"], sub=("(last one ", "🕵"),
+        moments=[
+            dict(slot=4, label="Puts on his \"little top hat\"", emoji="🎩", parts=[(2077.1, 2081.7)]),
+            dict(slot=5, label="CIA mind-reading tryouts", emoji="🔮", parts=[(106.6, 114.3)]),
+            dict(slot=3, label="\"You're a rock guy\"", emoji="🪨", parts=[(1995.7, 2002.4)]),
+            dict(slot=2, label="His own car fails the test", emoji="🚗", parts=[(1120.8, 1130.9), (1133.3, 1136.1)]),
+            dict(slot=1, label="\"Mafia? My mind goes to Kai\"", emoji="🎰", parts=[(922.7, 926.9)]),
+        ],
+        fix={},
     ),
 }
 
