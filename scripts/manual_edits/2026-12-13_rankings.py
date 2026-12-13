@@ -34,6 +34,20 @@ SPECS = {
         ],
         fix={"net": "NETT"},
     ),
+    "avengers": dict(
+        id="amp_ranking_kai_avengers_stream", src_dir=SRC, src="kai_avengers", out_dir=AMP,
+        title=["Ranking {Kai Cenat}'s", "Avengers Stream Moments"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="\"I could feel the aura\"", emoji="😮", parts=[(403.0, 404.8), (407.4, 412.6)]),
+            dict(slot=5, label="Explains what \"chat\" is", emoji="💬", parts=[(502.4, 505.2), (515.0, 518.0)]),
+            dict(slot=3, label="Two and a half Captain Americas", emoji="🛡", parts=[(2285.3, 2292.2)]),
+            dict(slot=2, label="Asks to be in the movie", emoji="🎬",
+                 parts=[(1299.8, 1302.2), (1308.3, 1309.5), (1312.3, 1316.9)]),
+            dict(slot=1, label="Gets the last Doomsday hat", emoji="🎩",
+                 parts=[(325.0, 327.1), (335.0, 342.5), (346.0, 348.6)]),
+        ],
+        fix={},
+    ),
 }
 
 if __name__ == "__main__":
