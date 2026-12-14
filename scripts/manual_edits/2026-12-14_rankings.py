@@ -31,6 +31,19 @@ SPECS = {
         ],
         fix={"marlin": "MARLON", "neruta": "NARUTO"},
     ),
+    "onepiece": dict(
+        id="amp_ranking_fanum_one_piece_packs", src_dir=SRC, src="fanum_op", out_dir=AMP,
+        title=["Ranking {Fanum}'s", "First Pack Opening"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="\"Never opened a pack in my life\"", emoji="📦", parts=[(22.1, 26.6)]),
+            dict(slot=5, label="The plan: find a shiny one", emoji="✨", parts=[(140.4, 142.8)]),
+            dict(slot=3, label="\"I think we just hit crazy\"", emoji="🤯", parts=[(1179.3, 1180.1), (1186.5, 1190.2)]),
+            dict(slot=2, label="$900? No, $2.80", emoji="💸", parts=[(1994.0, 1996.6), (2001.4, 2002.6), (2004.7, 2007.8)]),
+            dict(slot=1, label="Spent $250, best card $18", emoji="😭",
+                 parts=[(2664.3, 2670.2), (2671.7, 2674.1), (2791.8, 2793.6)]),
+        ],
+        fix={"impacts": "PACKS"},
+    ),
 }
 
 if __name__ == "__main__":
