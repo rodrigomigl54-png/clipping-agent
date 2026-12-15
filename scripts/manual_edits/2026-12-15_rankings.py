@@ -43,6 +43,18 @@ SPECS = {
         ],
         fix={"lays": "LACY"},
     ),
+    "trip": dict(
+        id="core_ranking_lacy_snow_trip", src_dir=SRC, src="lacy_trip", out_dir=CORE,
+        title=["Ranking {Lacy}'s", "Snow Trip Fails"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="Dressed as a blueberry", emoji="🫐", parts=[(134.3, 137.6), (139.2, 139.9), (1000.8, 1001.7)]),
+            dict(slot=5, label="No board, \"going for the views\"", emoji="🏔", parts=[(225.6, 229.2), (232.3, 235.1)]),
+            dict(slot=3, label="Ski lift too fast", emoji="🚡", parts=[(246.7, 252.7), (262.7, 265.2)]),
+            dict(slot=2, label="Banned from going back up", emoji="⛔", parts=[(434.8, 441.6)]),
+            dict(slot=1, label="First steak: raw, then burnt", emoji="🥩", parts=[(483.6, 486.6), (764.3, 767.4)]),
+        ],
+        fix={"salkey": "SILKY", "chad": "CHAT"},
+    ),
 }
 
 if __name__ == "__main__":
