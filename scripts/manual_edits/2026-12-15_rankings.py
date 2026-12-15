@@ -55,6 +55,18 @@ SPECS = {
         ],
         fix={"salkey": "SILKY", "chad": "CHAT"},
     ),
+    "societies": dict(
+        id="amp_ranking_agent_secret_societies", src_dir=SRC, src="agent_soc", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Secret Society Takes"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="\"Why are they in diapers?\"", emoji="🧷", parts=[(183.1, 187.4)]),
+            dict(slot=5, label="Thought it was the G8 summit", emoji="🌍", parts=[(218.2, 226.5)]),
+            dict(slot=3, label="\"Stop trying to scare me!\"", emoji="😨", parts=[(240.9, 247.8)]),
+            dict(slot=2, label="\"Just break in there, bro\"", emoji="💀", parts=[(1172.7, 1175.4), (1178.0, 1181.4)]),
+            dict(slot=1, label="The Kyle Lowry urinal story", emoji="🚽", parts=[(136.4, 143.2)]),
+        ],
+        fix={},
+    ),
 }
 
 if __name__ == "__main__":
