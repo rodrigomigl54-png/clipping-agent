@@ -4,6 +4,8 @@ creators' own uploads (free vidIQ import, 360p).
             trailer/movie audio, Cyclops quote + Hemsworth comments left out                              [AMP]
   impostor  Adapt "CORE IMPOSTOR GAME" (ZxSxTtS8uaA) — in-game accusations only                           [CORE]
   plane     Stable Ronaldo "I Tried Flying A Plane!" (MjakwtwzYOM) — swearing on the radio not shown   [CORE]
+  uber      Silky "Stuck In An Uber With CORE.." (lKjjU3xxxQ0) — same ride as Adapt's video; jokes about each
+            other / the driver and the impostor round already used left out                             [CORE]
 """
 import importlib.util
 import sys
@@ -54,6 +56,18 @@ SPECS = {
             dict(slot=1, label="Got a pilot deviation", emoji="📻", parts=[(1337.9, 1343.0), (1385.6, 1389.6), (1371.8, 1373.3)]),
         ],
         fix={"faa": "FAA"},
+    ),
+    "uber": dict(
+        id="core_ranking_silky_uber_ride", src_dir=SRC, src="silky_uber", out_dir=CORE,
+        title=["Ranking {Silky}'s", "CORE Car Ride Moments"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="Flight cut short by the FAA", emoji="✈", parts=[(0.0, 5.5)]),
+            dict(slot=5, label="\"Flood the chat with L's\"", emoji="📉", parts=[(7.3, 10.2)]),
+            dict(slot=3, label="\"Jason, are you my best friend?\"", emoji="🫂", parts=[(15.0, 19.2)]),
+            dict(slot=2, label="Fan test: \"Name five songs\"", emoji="🎵", parts=[(1371.8, 1374.5), (1389.5, 1392.7), (1397.3, 1398.0)]),
+            dict(slot=1, label="\"You don't like crispy?\"", emoji="🍟", parts=[(1108.1, 1114.0)]),
+        ],
+        fix={"faa": "FAA", "jean": "JEANS"},
     ),
 }
 
