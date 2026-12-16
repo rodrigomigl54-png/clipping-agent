@@ -6,6 +6,8 @@ creators' own uploads (free vidIQ import, 360p).
   plane     Stable Ronaldo "I Tried Flying A Plane!" (MjakwtwzYOM) — swearing on the radio not shown   [CORE]
   uber      Silky "Stuck In An Uber With CORE.." (lKjjU3xxxQ0) — same ride as Adapt's video; jokes about each
             other / the driver and the impostor round already used left out                             [CORE]
+  jewel     Agent 00 "These Jewel Thieves Outsmarted Everyone.." (lwBp_joVVwY) — only Agent's own lines; violence,
+            arrests and the murder ending left out                                                        [AMP]
 """
 import importlib.util
 import sys
@@ -68,6 +70,18 @@ SPECS = {
             dict(slot=1, label="\"You don't like crispy?\"", emoji="🍟", parts=[(1108.1, 1114.0)]),
         ],
         fix={"faa": "FAA", "jean": "JEANS"},
+    ),
+    "jewel": dict(
+        id="amp_ranking_agent_jewel_thieves", src_dir=SRC, src="agent_jewel", out_dir=AMP,
+        title=["Ranking {Agent 00}'s", "Jewel Heist Takes"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="\"Y'all have insurance, bro\"", emoji="🛡", parts=[(300.8, 303.0)]),
+            dict(slot=5, label="\"Jewelry is worth nothing\"", emoji="💎", parts=[(260.5, 262.9)]),
+            dict(slot=3, label="40-second heist, 5 stars", emoji="⭐", parts=[(598.4, 603.9), (605.0, 605.9)]),
+            dict(slot=2, label="\"Glass from Home Depot\"", emoji="🪟", parts=[(821.9, 826.2), (826.8, 830.3)]),
+            dict(slot=1, label="\"Bring the necklace to ME\"", emoji="👑", parts=[(520.8, 525.3), (526.1, 528.5)]),
+        ],
+        fix={},
     ),
 }
 
