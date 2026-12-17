@@ -2,6 +2,8 @@
 creators' own uploads (free vidIQ import, 360p). Owner: AMP focus on Kai Cenat; CORE focus on Marlon, Lacy, Stable.
   flight    Lacy "I Almost Died.." (d31eGhNqSSM) — water-fountain story left out                         [CORE]
   trivia    Marlon "I Tried Krillion for the First Time!" (dAlq56kx7vE) — wine question and dark joke left out [CORE]
+  bday      Kai Cenat "My Most Expensive Birthday Ever..." (4SxMPdF_Cc8) — only the gifts; sister's car and
+            slurs left out                                                                                 [AMP]
 """
 import importlib.util
 import sys
@@ -37,6 +39,18 @@ SPECS = {
             dict(slot=3, label="Round with a hole: weight plate", emoji="🏋", parts=[(103.3, 105.9), (110.0, 110.6)]),
             dict(slot=2, label="Forgot the word orangutan", emoji="🦧", parts=[(320.4, 321.7), (326.9, 328.1), (331.8, 333.2)]),
             dict(slot=1, label="Coastline? \"Costa Rica\"", emoji="🏖", parts=[(497.6, 499.0), (504.1, 505.0), (510.4, 511.8), (481.6, 483.5)]),
+        ],
+        fix={},
+    ),
+    "bday": dict(
+        id="amp_ranking_kai_birthday_gifts", src_dir=SRC, src="kai_bday", out_dir=AMP,
+        title=["Ranking {Kai}'s", "Birthday Gifts"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="Picked from 500 watches", emoji="⌚", parts=[(680.3, 684.3), (692.1, 694.1)]),
+            dict(slot=5, label="Guess the price, keep the watch", emoji="🎯", parts=[(982.4, 988.3)]),
+            dict(slot=3, label="MJ's handwritten lyrics", emoji="📝", parts=[(551.5, 556.3), (557.5, 560.1), (574.5, 575.4)]),
+            dict(slot=2, label="\"I might be cooked\"", emoji="😰", parts=[(1163.5, 1170.2)]),
+            dict(slot=1, label="Missed the $880K watch", emoji="💸", parts=[(1212.9, 1217.2), (1226.7, 1233.4), (1246.1, 1247.0)]),
         ],
         fix={},
     ),
