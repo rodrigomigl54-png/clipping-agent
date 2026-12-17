@@ -6,6 +6,7 @@ creators' own uploads (free vidIQ import, 360p). Owner: AMP focus on Kai Cenat; 
             slurs left out                                                                                 [AMP]
   magic     Kai Cenat "I Met The Craziest Magician On Monkey..." (11r8Q5ObCSQ) — only the (adult) magician's
             tricks; other strangers left out                                                              [AMP]
+  feud      Marlon "CORE FAMILY FEUD!" (XtRpqBRsGRM) — CORE vs 5 strangers; sexual/drinking answers, swearing left out [CORE]
 """
 import importlib.util
 import sys
@@ -67,6 +68,18 @@ SPECS = {
             dict(slot=1, label="The jump scare", emoji="😱", parts=[(1700.0, 1702.7), (1715.3, 1724.5), (1731.0, 1734.1), (1741.5, 1744.4)]),
         ],
         fix={},
+    ),
+    "feud": dict(
+        id="core_ranking_core_family_feud", src_dir=SRC, src="marlon_feud", out_dir=CORE,
+        title=["Ranking {CORE}'s", "Family Feud Answers"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="Milk & cookies? Incorrect", emoji="🍪", parts=[(1019.4, 1022.6), (1027.2, 1028.0), (1031.8, 1032.8)]),
+            dict(slot=5, label="Jason: \"The Three Stooges?\"", emoji="🤡", parts=[(1631.2, 1631.8), (1636.9, 1638.4)]),
+            dict(slot=3, label="Lacy skipped the easy one", emoji="❄", parts=[(1656.5, 1657.8), (1660.6, 1661.5)]),
+            dict(slot=2, label="Marlon: Frosty the Snowman", emoji="⛄", parts=[(1682.5, 1683.1), (1685.0, 1687.0), (1688.2, 1690.3)]),
+            dict(slot=1, label="Triple points... CORE wins", emoji="🏆", parts=[(2198.0, 2199.3), (2304.2, 2308.3)]),
+        ],
+        fix={"students": "STOOGES", "kor": "CORE", "marlin": "MARLON"},
     ),
 }
 
