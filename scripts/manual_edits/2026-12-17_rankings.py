@@ -1,6 +1,7 @@
 """Ranking clips 2026-12-17 (format: scripts/manual_edits/ranking.py, no SFX). Moments found and cut by us from the
 creators' own uploads (free vidIQ import, 360p). Owner: AMP focus on Kai Cenat; CORE focus on Marlon, Lacy, Stable.
   flight    Lacy "I Almost Died.." (d31eGhNqSSM) — water-fountain story left out                         [CORE]
+  trivia    Marlon "I Tried Krillion for the First Time!" (dAlq56kx7vE) — wine question and dark joke left out [CORE]
 """
 import importlib.util
 import sys
@@ -24,6 +25,18 @@ SPECS = {
             dict(slot=3, label="The weight check got exposed", emoji="⚖", parts=[(179.3, 180.4), (230.6, 232.7), (388.6, 391.0), (401.1, 402.6)]),
             dict(slot=2, label="\"It says no step\"", emoji="🚫", parts=[(408.9, 411.1)]),
             dict(slot=1, label="\"We almost got cooked\"", emoji="🌧", parts=[(764.1, 769.5), (788.9, 791.8), (798.6, 799.6)]),
+        ],
+        fix={},
+    ),
+    "trivia": dict(
+        id="core_ranking_marlon_trivia", src_dir=SRC, src="marlon_krillion", out_dir=CORE,
+        title=["Ranking {Marlon}'s", "Worst Trivia Answers"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="\"Best score in the house\"", emoji="🧠", parts=[(19.4, 22.0), (37.3, 38.7)]),
+            dict(slot=5, label="Didn't know what a vowel is", emoji="🔤", parts=[(67.6, 69.6), (71.0, 72.4), (80.1, 81.0), (92.7, 93.7)]),
+            dict(slot=3, label="Round with a hole: weight plate", emoji="🏋", parts=[(103.3, 105.9), (110.0, 110.6)]),
+            dict(slot=2, label="Forgot the word orangutan", emoji="🦧", parts=[(320.4, 321.7), (326.9, 328.1), (331.8, 333.2)]),
+            dict(slot=1, label="Coastline? \"Costa Rica\"", emoji="🏖", parts=[(497.6, 499.0), (504.1, 505.0), (510.4, 511.8), (481.6, 483.5)]),
         ],
         fix={},
     ),
