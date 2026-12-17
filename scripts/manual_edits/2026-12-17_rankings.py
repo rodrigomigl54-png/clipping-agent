@@ -4,6 +4,8 @@ creators' own uploads (free vidIQ import, 360p). Owner: AMP focus on Kai Cenat; 
   trivia    Marlon "I Tried Krillion for the First Time!" (dAlq56kx7vE) — wine question and dark joke left out [CORE]
   bday      Kai Cenat "My Most Expensive Birthday Ever..." (4SxMPdF_Cc8) — only the gifts; sister's car and
             slurs left out                                                                                 [AMP]
+  magic     Kai Cenat "I Met The Craziest Magician On Monkey..." (11r8Q5ObCSQ) — only the (adult) magician's
+            tricks; other strangers left out                                                              [AMP]
 """
 import importlib.util
 import sys
@@ -51,6 +53,18 @@ SPECS = {
             dict(slot=3, label="MJ's handwritten lyrics", emoji="📝", parts=[(551.5, 556.3), (557.5, 560.1), (574.5, 575.4)]),
             dict(slot=2, label="\"I might be cooked\"", emoji="😰", parts=[(1163.5, 1170.2)]),
             dict(slot=1, label="Missed the $880K watch", emoji="💸", parts=[(1212.9, 1217.2), (1226.7, 1233.4), (1246.1, 1247.0)]),
+        ],
+        fix={},
+    ),
+    "magic": dict(
+        id="amp_ranking_kai_magician", src_dir=SRC, src="kai_magic", out_dir=AMP,
+        title=["Ranking {Kai} vs", "The Monkey App Magician"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="\"Two random numbers\"", emoji="🔢", parts=[(1594.7, 1596.4), (1609.9, 1611.5)]),
+            dict(slot=5, label="Numbers already on the card", emoji="🃏", parts=[(1621.6, 1625.4)]),
+            dict(slot=3, label="Kai exposed the trick", emoji="🕵", parts=[(1626.8, 1633.8)]),
+            dict(slot=2, label="Round 2: \"You got me\"", emoji="🫡", parts=[(1644.8, 1647.2), (1649.9, 1650.3), (1653.2, 1654.2)]),
+            dict(slot=1, label="The jump scare", emoji="😱", parts=[(1700.0, 1702.7), (1715.3, 1724.5), (1731.0, 1734.1), (1741.5, 1744.4)]),
         ],
         fix={},
     ),
