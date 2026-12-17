@@ -7,6 +7,7 @@ creators' own uploads (free vidIQ import, 360p). Owner: AMP focus on Kai Cenat; 
   magic     Kai Cenat "I Met The Craziest Magician On Monkey..." (11r8Q5ObCSQ) — only the (adult) magician's
             tricks; other strangers left out                                                              [AMP]
   feud      Marlon "CORE FAMILY FEUD!" (XtRpqBRsGRM) — CORE vs 5 strangers; sexual/drinking answers, swearing left out [CORE]
+  cars      Stable Ronaldo "Touring The #1 Car Collection In America!" (Dwx2uaBRlUQ) — 2nd import try worked  [CORE]
 """
 import importlib.util
 import sys
@@ -80,6 +81,18 @@ SPECS = {
             dict(slot=1, label="Triple points... CORE wins", emoji="🏆", parts=[(2198.0, 2199.3), (2304.2, 2308.3)]),
         ],
         fix={"students": "STOOGES", "kor": "CORE", "marlin": "MARLON"},
+    ),
+    "cars": dict(
+        id="core_ranking_stable_car_collection", src_dir=SRC, src="stable_cars", out_dir=CORE,
+        title=["Ranking {Stable}'s", "Car Collection Tour"], sub=("(last one ", "🔥"),
+        moments=[
+            dict(slot=4, label="\"$10M budget, what do you buy?\"", emoji="💰", parts=[(751.1, 756.3)]),
+            dict(slot=5, label="\"What are we doing wrong?\"", emoji="📉", parts=[(788.7, 793.4), (793.7, 794.9)]),
+            dict(slot=3, label="The crashed F40's wheel", emoji="🛞", parts=[(1762.8, 1768.1)]),
+            dict(slot=2, label="\"It's an alien\"", emoji="👽", parts=[(1878.0, 1878.5), (1881.5, 1886.9)]),
+            dict(slot=1, label="Hypercar ride + GTA 6 talk", emoji="🏎", parts=[(2584.2, 2586.1), (2587.9, 2589.2), (2601.2, 2602.0), (2604.4, 2606.5)]),
+        ],
+        fix={"gt6": "GTA 6", "f40": "F40", "gtr": "GTR"},
     ),
 }
 
